@@ -26,11 +26,9 @@ TP_admin_unix/
 │   └── screenshots/
 ├── TPN3/
 │   ├── TP3- Configuration cibles-services-journalctl_251027_032527.pdf
-│   ├── compte_rendu/
 │   └── screenshots/
 ├── TPN4/
 │   ├── TP4-Gestion des paquetages.pdf
-│   ├── compte_rendu/
 │   │   └── TP4_Guide_explique_RHEL9.docx
 │   └── screenshots/
 └── TPN5/
@@ -45,7 +43,6 @@ Les dossiers réservés aux captures et aux comptes rendus peuvent être encore 
 - [Énoncé du TP2 — GRUB2](<TPN2/TP2- Configuration Grub2-V3_261019_105344.pdf>)
 - [Énoncé du TP3 — systemd](<TPN3/TP3- Configuration cibles-services-journalctl_251027_032527.pdf>)
 - [Énoncé du TP4 — Gestion des paquetages](<TPN4/TP4-Gestion des paquetages.pdf>)
-- [Guide expliqué du TP4 — RHEL 9 (Word)](TPN4/compte_rendu/TP4_Guide_explique_RHEL9.docx)
 - [Énoncé du TP5 — Intégration dans les réseaux](<TPN5/TP5-intégration dans les réseaux.pdf>)
 - [Synthèse du TP3 — Systemd, services et journalctl](synthese/Synthese_TP3_Systemd_Services_Journalctl.pdf)
 - [Synthèse du TP4 — Gestion des paquetages](synthese/Synthese_TP4_Gestion_des_Paquetages.pdf)
@@ -54,7 +51,6 @@ Les dossiers réservés aux captures et aux comptes rendus peuvent être encore 
 
 - **Énoncé** : placer le PDF directement dans le dossier du TP concerné.
 - **Captures** : utiliser `TPN*/screenshots/`, avec des noms descriptifs et numérotés.
-- **Compte rendu** : utiliser ou créer `TPN*/compte_rendu/` pour les documents PDF, DOCX ou Markdown.
 - **Scripts et corrections** : les placer dans le dossier du TP concerné.
 - **Synthèses de révision** : les regrouper dans `synthese/`.
 
